@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <title>Robot Control</title>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./assets/ws.js" defer></script>
+    <script src="https://kit.fontawesome.com/cb8e40d4ff.js" crossorigin="anonymous"></script>
+  <style>@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');</style>
+</head>
+<body>
+  <h1>Robot Control</h1>
+  <p id="status">Connecting...</p>
+
+  <div class="controls">
+    <div class="control-section">
+      <h1>Roll</h1>
+      <div class="buttons">
+        <button class="control-button" id="rollLeft"><i class="fa-solid fa-angle-left"></i></button>
+        <button class="control-button" id="rollRight"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+      <div class="control-slider">
+        <input type="range" id="rollDistance" max="100" step="5" value="10" oninput="rollOut.value=this.value">
+        <label for="rollDistance">Distance:<output id="rollOut">10</output></label>
+      </div>
+    </div>
+    <div class="control-section">
+      <h1>Shoulder</h1>
+      <div class="buttons">
+        <button class="control-button" id="shoulderUp"><i class="fa-solid fa-angle-up"></i></button>
+        <button class="control-button" id="shoulderDown"><i class="fa-solid fa-angle-down"></i></button>
+      </div>
+      <div class="control-slider">
+        <input type="range" id="shoulderDistance" max="100" step="5" value="10" oninput="shoulderOut.value=this.value">
+        <label for="shoulderDistance">Distance:<output id="shoulderOut">10</output></label>
+      </div>
+    </div>
+    <div class="control-section">
+      <h1>Elbow</h1>
+      <div class="buttons">
+        <button class="control-button" id="elbowUp"><i class="fa-solid fa-angle-up"></i></button>
+        <button class="control-button" id="elbowDown"><i class="fa-solid fa-angle-down"></i></button>
+      </div>
+      <div class="control-slider">
+        <input type="range" id="elbowDistance" max="100" step="5" value="10" oninput="elbowOut.value=this.value">
+        <label for="elbowDistance">Distance:<output id="elbowOut">10</output></label>
+      </div>
+    </div>
+  </div>
+
+  <div class="global-controls">
+    <button class="global-button" id="homeActive"><i class="fa-solid fa-house"></i> Home</button>
+  </div>
+  <p id="log"></p>
+</body>
+</html>
