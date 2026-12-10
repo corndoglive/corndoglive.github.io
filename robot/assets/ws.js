@@ -1,7 +1,7 @@
 const statusEl = document.getElementById('status')
 const logEl = document.getElementById('log')
 
-const protocol = location.protocol === 'https:' ? 'wss:' : 'ws:'
+const protocol = 'ws:'
 const host = 'robot.corndog.live'
 const wsUrl = `${protocol}//${host}:8080`
 
